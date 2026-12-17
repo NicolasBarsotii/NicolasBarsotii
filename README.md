@@ -1,7 +1,7 @@
 <h1>Nicolas Barsoti</h1> 
 
 - 🌱 Eu sou um programador Full-Stack
-- 🎇 Eu tenho 20 anos e faço aniversário 07/11/05.
+- 🎇 Eu tenho 21 anos e faço aniversário 07/11/05.
 - 📩 Entrar em Contato: 👇🏼
 
 <a href="https://www.linkedin.com/in/nicolas-barsoti-7320a6305/" rel="nofollow" title="Entrar no Linkedin">
